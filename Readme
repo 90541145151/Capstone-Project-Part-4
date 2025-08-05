@@ -1,0 +1,38 @@
+# Capstone Project - Part 4: Pokédex Web App
+
+## Overview
+
+A fully functional Pokédex app built using HTML, CSS, and JavaScript. This app fetches Pokémon data using the Fetch API and allows real-time search without page reload.
+
+## Features
+
+- Fetch and display 50 Pokémon from PokéAPI
+- Search by name
+- Responsive layout
+- No page refresh
+- Clean and modern design
+
+## Technologies
+
+- HTML5
+- CSS3
+- JavaScript (ES6)
+- Fetch API
+
+## How it Works
+
+- Uses Fetch API to load 50 Pokémon from PokéAPI
+- Displays name, image, and type
+- Input field filters results live using JavaScript Event Listeners
+
+## Challenges
+
+- Managing multiple API calls efficiently
+- Ensuring search filters update dynamically without delay
+- Keeping the layout responsive for different screen sizes
+
+## Resources
+
+- [https://pokeapi.co](https://pokeapi.co)
+- [W3Schools](https://www.w3schools.com/)
+- [MDN Web Docs](https://developer.mozilla.org/)
